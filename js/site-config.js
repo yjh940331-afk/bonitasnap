@@ -9,7 +9,7 @@ window.SITE_CONFIG = {
   tagline: "",
   kakao: "https://pf.kakao.com/_AxnPxdn",
   hero: { image: "" },
-  about: { image: "", title: "Natural & Timeless", body: "" },
+  about: { image: "", title: "보니따 스냅", body: "대표 작가가 직접 촬영하는 아이폰 웨딩 스냅입니다." },
   portfolio: [], portfolioAlbums: [], products: [], process: [], faq: [],
   photographer: {
     title: "대표 작가 박아름",
